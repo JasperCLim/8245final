@@ -19,8 +19,7 @@ The binary target combines `secret` and `confidential` into `classified`, while 
 
 ## Team participants
 
-- JasperCLim (@JasperCLim)
-- Add remaining team member names and student IDs here
+- Jasper Lim (@JasperCLim) 9117038
 
 ## Setup
 
